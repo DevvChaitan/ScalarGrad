@@ -1,0 +1,10 @@
+# Dev, testing, and visualization dependencies
+# Core autograd package is pure Python with zero required runtime dependencies.
+pytest
+numpy
+matplotlib
+graphviz
+
+# Used strictly inside tests/ for reference gradient verification
+# Tip (CPU-only install): pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch

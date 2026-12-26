@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Test caches
+.pytest_cache/
+
+# Temporary rendered graph outputs
+*.gv
+*.dot
+tmp_*.png
+tmp_*.svg
+tmp_*.pdf
+rendered/
