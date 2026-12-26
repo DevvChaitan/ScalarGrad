@@ -2,5 +2,16 @@
 
 from scalargrad.engine import Scalar
 from scalargrad.gradcheck import gradcheck, numerical_gradient
+from scalargrad.nn import Layer, MLP, Module, Neuron
+from scalargrad.optimizer import SGD
 
-__all__ = ["Scalar", "gradcheck", "numerical_gradient"]
+__all__ = [
+    "Scalar",
+    "gradcheck",
+    "numerical_gradient",
+    "Module",
+    "Neuron",
+    "Layer",
+    "MLP",
+    "SGD",
+]
